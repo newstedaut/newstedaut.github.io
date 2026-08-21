@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum Glitch — small Android games</title>
+<meta name="description" content="Quantum Glitch makes small Android games. No accounts, no subscriptions, no energy bars.">
+<style>
+  :root{
+    --bg:#0d1015; --panel:#151a22; --line:#242c38;
+    --ink:#e8ecf2; --dim:#8d99ab;
+    --cc1:#ff4d6d; --cc2:#ffb703; --cc3:#2ec4b6; --cc4:#5b8cff; --cc5:#b57bff;
+    --bp:#ff8fa3;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:64px 20px 80px}
+  header{margin-bottom:56px}
+  .logo{display:flex; align-items:center; gap:14px; margin-bottom:22px}
+  .logo .grid{
+    width:38px; height:38px; display:grid; gap:3px;
+    grid-template-columns:repeat(2,1fr); grid-template-rows:repeat(2,1fr);
+  }
+  .logo .grid i{border-radius:4px; display:block}
+  h1{font-size:1.55rem; margin:0; letter-spacing:-.01em}
+  .tag{color:var(--dim); font-size:1.05rem; max-width:46ch; margin:0}
+  h2{font-size:.78rem; text-transform:uppercase; letter-spacing:.12em;
+     color:var(--dim); font-weight:600; margin:0 0 18px}
+  .card{
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:24px; margin-bottom:18px; display:flex; gap:20px; align-items:flex-start;
+  }
+  .mark{flex:0 0 56px; height:56px; border-radius:12px; padding:8px;
+        background:#0b0e13; border:1px solid var(--line)}
+  .mark .g{width:100%; height:100%; display:grid; gap:2px;
+           grid-template-columns:repeat(3,1fr); grid-template-rows:repeat(3,1fr)}
+  .mark .g i{border-radius:2px; display:block}
+  .mark .b{width:100%; height:100%; display:flex; align-items:center;
+           justify-content:center; gap:4px}
+  .mark .b i{display:block; border-radius:50%}
+  .card h3{margin:0 0 6px; font-size:1.1rem}
+  .card p{margin:0 0 14px; color:var(--dim); font-size:.95rem}
+  .body{min-width:0}
+  a.btn{
+    display:inline-block; padding:8px 15px; border-radius:8px;
+    background:#1f6feb; color:#fff; text-decoration:none; font-size:.88rem;
+    font-weight:600;
+  }
+  a.btn:hover{background:#2b7cf7}
+  .soon{
+    display:inline-block; padding:8px 15px; border-radius:8px;
+    border:1px dashed var(--line); color:var(--dim); font-size:.88rem;
+  }
+  footer{
+    margin-top:56px; padding-top:24px; border-top:1px solid var(--line);
+    color:var(--dim); font-size:.87rem;
+  }
+  footer a{color:var(--dim)}
+  @media (max-width:520px){
+    .wrap{padding:40px 16px 60px}
+    .card{flex-direction:column; gap:14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">
+      <span class="grid" aria-hidden="true">
+        <i style="background:var(--cc1)"></i><i style="background:var(--cc3)"></i>
+        <i style="background:var(--cc4)"></i><i style="background:var(--cc2)"></i>
+      </span>
+      <h1>Quantum Glitch</h1>
+    </div>
+    <p class="tag">Small Android games, made by one person. No accounts, no
+      subscriptions, no energy bars — you set the pace.</p>
+  </header>
+
+  <h2>Games</h2>
+
+  <div class="card">
+    <div class="mark" aria-hidden="true">
+      <span class="g">
+        <i style="background:var(--cc1)"></i><i style="background:var(--cc1)"></i><i style="background:#0b0e13"></i>
+        <i style="background:var(--cc3)"></i><i style="background:var(--cc1)"></i><i style="background:var(--cc2)"></i>
+        <i style="background:var(--cc4)"></i><i style="background:var(--cc5)"></i><i style="background:var(--cc2)"></i>
+      </span>
+    </div>
+    <div class="body">
+      <h3>Chroma Chain: Block Puzzle</h3>
+      <p>A block puzzle with one extra rule: the blocks have colours. Clear a
+        line where half the cells share a colour and a chain reaction takes
+        every connected cell of that colour with it. One line can turn into
+        twenty. No timer, no time pressure.</p>
+      <span class="soon">Coming soon to Google Play</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="mark" aria-hidden="true">
+      <span class="b">
+        <i style="width:14px;height:18px;background:var(--bp)"></i>
+        <i style="width:18px;height:22px;background:var(--cc2)"></i>
+        <i style="width:12px;height:15px;background:var(--cc3)"></i>
+      </span>
+    </div>
+    <div class="body">
+      <h3>Balloon Pop</h3>
+      <p>Tap balloons, chase your best score, unlock the next set. Short rounds
+        that fit into a queue or a coffee break. Free, offline-friendly, and it
+        remembers where you left off.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.antigravity.balloonpop">Get it on Google Play</a>
+    </div>
+  </div>
+
+  <footer>
+    <p><a href="https://sites.google.com/view/baloon-pop/">Privacy policy</a>
+       &nbsp;·&nbsp;
+       <a href="mailto:qglitchstudios@gmail.com">Contact</a></p>
+    <p>Both games are free and paid for by advertising. Ads are served by Google
+       AdMob; in the EEA and the UK you are asked for consent before any ad is
+       loaded, and you can change that choice at any time inside the game.</p>
+  </footer>
+
+</div>
+</body>
+</html>

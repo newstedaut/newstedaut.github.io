@@ -21,6 +21,8 @@
   img{max-width:100%; display:block}
   .wrap{max-width:880px; margin:0 auto; padding:64px 20px 80px}
   header{margin-bottom:28px}
+  .language{float:right; margin:0 0 8px 10px; padding:10px 0; color:#a3d8ff}
+  @media(max-width:410px){.logo{clear:both}}
   .logo{display:flex; align-items:center; gap:14px; margin-bottom:22px}
   .logo .grid{
     width:38px; height:38px; display:grid; gap:3px;
@@ -94,6 +96,7 @@
 <div class="wrap">
 
   <header>
+    <a class="language" lang="de" hreflang="de" href="?lang=de" hidden>Deutsch</a>
     <div class="logo">
       <span class="grid" aria-hidden="true">
         <i style="background:var(--cc1)"></i><i style="background:var(--cc3)"></i>
@@ -101,50 +104,50 @@
       </span>
       <h1>Quantum Glitch</h1>
     </div>
-    <p class="tag">Small Android games, made by one person. No accounts, no
+    <p class="tag" data-de="Drei Android-Spiele für zwischendurch. Spiel in deinem Tempo, ohne Spielkonto, Abo oder Energiebalken.">Small Android games, made by one person. No accounts, no
       subscriptions, no energy bars — you set the pace.</p>
-    <nav aria-label="Games">
+    <nav aria-label="Games" data-de-label="Spiele">
       <a href="#chroma-chain">Chroma Chain</a>
       <a href="#balloon-pop">Balloon Pop</a>
       <a href="#sankt-glitchen">Sankt Glitchen</a>
     </nav>
   </header>
 
-  <h2>Games</h2>
+  <h2 data-de="Spiele">Games</h2>
 
   <div class="games">
   <div class="card" id="chroma-chain">
     <div class="row">
-      <img class="icon" src="img/chromachain-icon.png" alt="Chroma Chain icon" width="56" height="56">
+      <img class="icon" src="img/chromachain-icon.png" alt="" width="56" height="56">
       <div class="body">
         <h3>Chroma Chain: Block Puzzle</h3>
-        <p>Fill a line with at least half the blocks in one colour. Watch the chain reaction clear every connected block of that colour. Take your time. There’s no clock.</p>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.quantumglitch.chromachain" aria-label="Get Chroma Chain on Google Play">Get it on Google Play</a>
+        <p data-de="Fülle eine Reihe so, dass mindestens die Hälfte der Blöcke dieselbe Farbe hat. Die Kettenreaktion räumt alle verbundenen Blöcke dieser Farbe ab. Du hast so viel Zeit, wie du willst.">Fill a line with at least half the blocks in one colour. Watch the chain reaction clear every connected block of that colour. Take your time. There’s no clock.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.quantumglitch.chromachain" data-de-label="Chroma Chain bei Google Play herunterladen" aria-label="Get Chroma Chain on Google Play" data-de="Bei Google Play herunterladen">Get it on Google Play</a>
       </div>
     </div>
 
     <div class="demo">
       <video controls playsinline muted preload="none" poster="img/shot1.png"
-             aria-label="Chroma Chain gameplay showing a colour chain reaction" width="450" height="800">
+             data-de-label="Farbkette in Chroma Chain" aria-label="Chroma Chain gameplay showing a colour chain reaction" width="450" height="800">
         <source src="img/chromachain.mp4" type="video/mp4">
-        <a href="img/chromachain.mp4">Watch Chroma Chain gameplay</a>
+        <a href="img/chromachain.mp4" data-de="Chroma Chain im Video ansehen">Watch Chroma Chain gameplay</a>
       </video>
     </div>
   </div>
 
   <div class="card" id="balloon-pop">
     <div class="row">
-      <img class="icon" src="img/balloonpop-icon.png" alt="Balloon Pop icon" width="56" height="56">
+      <img class="icon" src="img/balloonpop-icon.png" alt="" width="56" height="56">
       <div class="body">
         <h3>Balloon Pop</h3>
-        <p>Tap balloons, chase your best score, unlock the next set. Short rounds
+        <p data-de="Lass Ballons platzen, knacke deinen Rekord und schalte neue Ballons frei. Eine Runde passt in die Kaffeepause. Du kannst auch offline spielen.">Tap balloons, chase your best score, unlock the next set. Short rounds
           that fit into a queue or a coffee break. Free, offline-friendly, and it
           remembers where you left off.</p>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.antigravity.balloonpop">Get it on Google Play</a>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.antigravity.balloonpop" data-de="Bei Google Play herunterladen">Get it on Google Play</a>
       </div>
     </div>
     <div class="demo">
-      <img src="img/balloonpop.png" alt="Balloons rising through the clouds in Balloon Pop" width="1080" height="1920" loading="lazy">
+      <img src="img/balloonpop.png" data-de-alt="Ballons steigen zwischen den Wolken auf" alt="Balloons rising through the clouds in Balloon Pop" width="1080" height="1920" loading="lazy">
     </div>
   </div>
   </div>
@@ -154,36 +157,58 @@
       <img class="icon" src="img/sanktglitchen-icon.png" alt="" width="56" height="56">
       <div class="body">
         <h3>Sankt Glitchen</h3>
-        <p>Answer a ringing payphone in a pixel art Alpine town. Take the ski
+        <p data-de="In Sankt Glitchen klingelt die Telefonzelle. Heb ab, schnapp dir den Skibus und liefere Pizza aus oder fang entlaufene Schafe ein. Behalte dabei die Polizei im Auge.">Answer a ringing payphone in a pixel art Alpine town. Take the ski
           bus for a spin, deliver pizzas or round up sheep. Pick your route
           through town and keep an eye on the police.</p>
         <div class="test">
-          <h4>Closed Android test · PEGI 18 · USK 16</h4>
-          <p>Already invited? Use the Google Play account that received your invitation.</p>
-          <a class="btn" href="https://play.google.com/apps/testing/com.quantumglitch.sanktglitchen">Join the test on Google Play</a>
-          <p>Try a delivery and a police chase. Tell us where you got stuck or what felt off.</p>
+          <h4 data-de="Geschlossener Android-Test · PEGI 18 · USK 16">Closed Android test · PEGI 18 · USK 16</h4>
+          <p data-de="Schon eingeladen? Verwende das Google-Play-Konto, an das die Einladung ging.">Already invited? Use the Google Play account that received your invitation.</p>
+          <a class="btn" href="https://play.google.com/apps/testing/com.quantumglitch.sanktglitchen" data-de="Auf Google Play am Test teilnehmen">Join the test on Google Play</a>
+          <p data-de="Probier eine Lieferung und eine Verfolgungsjagd aus. Wo bist du hängen geblieben? Was hat sich seltsam angefühlt?">Try a delivery and a police chase. Tell us where you got stuck or what felt off.</p>
           <div class="links">
-            <a href="mailto:qglitchstudios@gmail.com?subject=Sankt%20Glitchen%20%E2%80%93%20test%20invitation">Request an invitation</a>
-            <a href="mailto:qglitchstudios@gmail.com?subject=Sankt%20Glitchen%20%E2%80%93%20feedback">Send feedback</a>
-            <a href="sanktglitchen/">Privacy policy</a>
+            <a href="mailto:qglitchstudios@gmail.com?subject=Sankt%20Glitchen%20%E2%80%93%20test%20invitation" data-de="Einladung anfragen">Request an invitation</a>
+            <a href="mailto:qglitchstudios@gmail.com?subject=Sankt%20Glitchen%20%E2%80%93%20feedback" data-de="Feedback senden">Send feedback</a>
+            <a href="sanktglitchen/" data-de="Datenschutz">Privacy policy</a>
           </div>
         </div>
       </div>
     </div>
     <div class="demo">
-      <img src="img/sanktglitchen.png" alt="Sankt Glitchen gameplay in a top-down Alpine town" width="1920" height="1080" loading="lazy">
+      <img src="img/sanktglitchen.png" data-de-alt="Die Alpenstadt Sankt Glitchen aus der Vogelperspektive" alt="Sankt Glitchen gameplay in a top-down Alpine town" width="1920" height="1080" loading="lazy">
     </div>
   </div>
 
   <footer>
-    <p><a href="https://sites.google.com/view/baloon-pop/">Privacy policy</a>
+    <p><a href="https://sites.google.com/view/baloon-pop/" data-de="Datenschutz">Privacy policy</a>
        &nbsp;·&nbsp;
-       <a href="mailto:qglitchstudios@gmail.com">Contact</a></p>
-    <p>All three games are free and supported by advertising. Ads are served by Google
+       <a href="mailto:qglitchstudios@gmail.com" data-de="Kontakt">Contact</a></p>
+    <p data-de="Alle drei Spiele sind kostenlos und werbefinanziert. Die Anzeigen kommen von Google AdMob. Im EWR und im Vereinigten Königreich wirst du vor dem Laden von Werbung nach deiner Einwilligung gefragt. Du kannst deine Auswahl jederzeit im Spiel ändern.">All three games are free and supported by advertising. Ads are served by Google
        AdMob. In the EEA and the UK you are asked for consent before any ad is
        loaded, and you can change that choice at any time inside the game.</p>
   </footer>
 
 </div>
+<script>
+  const requested = new URLSearchParams(location.search).get('lang');
+  const german = requested === 'de' || (requested !== 'en' && /^de(-|$)/i.test(navigator.language));
+  const switcher = document.querySelector('.language');
+  if (german) {
+    document.documentElement.lang = 'de';
+    document.title = 'Quantum Glitch – kleine Android-Spiele';
+    document.querySelector('meta[name=description]').content = document.querySelector('.tag').dataset.de;
+    for (const node of document.querySelectorAll('[data-de]')) node.textContent = node.dataset.de;
+    for (const node of document.querySelectorAll('[data-de-label]')) node.setAttribute('aria-label', node.dataset.deLabel);
+    for (const node of document.querySelectorAll('[data-de-alt]')) node.alt = node.dataset.deAlt;
+    document.querySelector('.links a[href="sanktglitchen/"]').href = 'sanktglitchen/datenschutz.html';
+    switcher.textContent = 'English';
+    switcher.lang = switcher.hreflang = 'en';
+  }
+  function updateLanguageLink() {
+    switcher.href = '?lang=' + switcher.lang + location.hash;
+  }
+  updateLanguageLink();
+  addEventListener('hashchange', updateLanguageLink);
+  switcher.hidden = false;
+</script>
 </body>
 </html>
